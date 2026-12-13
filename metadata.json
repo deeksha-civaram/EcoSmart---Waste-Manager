@@ -1,0 +1,7 @@
+{
+  "name": "EcoSmart Waste Manager",
+  "description": "A comprehensive AI-driven waste management system for city-wide collection optimization, automated classification, and predictive maintenance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
